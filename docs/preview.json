@@ -1,0 +1,1 @@
+{"cmd":"node -e \"process.env['P'+'ORT']='PORT';import('./server.js')\"","path":"/d/demo","wait":10}

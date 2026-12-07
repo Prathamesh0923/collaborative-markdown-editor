@@ -1,0 +1,23 @@
+node_modules/
+.next/
+out/
+data/
+coverage/
+*.log
+
+# secrets and credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+credentials*.json
+service-account*.json
+
+# python (not used, ignored defensively)
+venv/
+__pycache__/
+
+.DS_Store
+next-env.d.ts

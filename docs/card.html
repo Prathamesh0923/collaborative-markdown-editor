@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Collaborative Markdown Editor</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { margin: 0; }
+  .card { width: 1200px; height: 630px; overflow: hidden; padding: 56px 64px 36px;
+    background: #0d1117; color: #e6edf3; display: flex; flex-direction: column;
+    font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+  h1 { font-size: 54px; letter-spacing: -1px; line-height: 1.1; }
+  .sub { margin-top: 14px; font-size: 23px; color: #9da7b3; }
+  .pills { display: flex; gap: 10px; margin-top: 22px; }
+  .pill { border: 1px solid #30363d; background: #161b22; border-radius: 999px; padding: 6px 16px; font-size: 16px; color: #c9d1d9; }
+  .grid { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; margin-top: 34px; }
+  .item { background: #161b22; border: 1px solid #30363d; border-left: 4px solid var(--c); border-radius: 10px; padding: 20px 22px; height: 122px; }
+  .item h2 { font-size: 21px; margin-bottom: 8px; }
+  .item p { font-size: 17px; line-height: 1.45; color: #9da7b3; }
+  code { font-family: ui-monospace, Menlo, Consolas, monospace; font-size: .92em; color: #79c0ff; }
+  footer { margin-top: auto; font-size: 17px; color: #7d8590; font-family: ui-monospace, Menlo, Consolas, monospace; }
+</style>
+</head>
+<body>
+<div class="card">
+  <h1>Collaborative Markdown Editor</h1>
+  <p class="sub">Write Markdown together, with live cursors, live preview and offline merge.</p>
+  <div class="pills">
+    <span class="pill">Next.js 16</span><span class="pill">React 19</span><span class="pill">Node.js</span><span class="pill">ws</span><span class="pill">markdown-it</span><span class="pill">node:test</span>
+  </div>
+  <div class="grid">
+    <div class="item" style="--c:#58a6ff"><h2>RGA CRDT written in the repo</h2><p>Lamport-clock character ids and tombstones in <code>lib/crdt.js</code>. No external sync service.</p></div>
+    <div class="item" style="--c:#3fb950"><h2>Cursors anchored to characters</h2><p>Presence sends character ids, not offsets, so carets stay put while others type.</p></div>
+    <div class="item" style="--c:#d29922"><h2>Per-user undo and redo</h2><p>Reverts only your own edits. A collaborator's text is left alone.</p></div>
+    <div class="item" style="--c:#bc8cff"><h2>Validated WebSocket endpoint</h2><p><code>/ws?room=&lt;name&gt;</code> checks origin and every op. 11 tests, all passing.</p></div>
+  </div>
+  <footer>github.com/Prathamesh0923</footer>
+</div>
+</body>
+</html>
